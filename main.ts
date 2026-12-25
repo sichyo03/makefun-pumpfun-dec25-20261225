@@ -351,3 +351,8 @@ await runBot({
     return decide(state, batch);
   },
 });
+
+// Stage-2 revision note (2026-12-25): the dev window's profit leaned on its
+// three best coins, so position sizing stays capped per mint and the filler
+// tier stays lean; widening either to chase dev PnL would raise drawdown
+// risk on the unseen final window without adding distinct-mint breadth.
