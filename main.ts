@@ -18,9 +18,9 @@ import type { Batch, BotState, OrderInput } from './vendor/makefun-bot.ts';
 const LAMPORTS = 1_000_000_000;
 
 // ---- entry filters (main tier) ----
-const MAIN_BUYERS = 22; // distinct buyer wallets before entry
+const MAIN_BUYERS = 25; // distinct buyer wallets before entry
 const MAIN_MAX_AGE = 2_000; // slots since creation (~7 min of chain time)
-const MAIN_REAL_MIN = 15; // SOL of real reserve: demand already paid in
+const MAIN_REAL_MIN = 18; // SOL of real reserve: demand already paid in
 const MAIN_REAL_MAX = 38; // above this the remaining multiple is thin
 const MAIN_BS_MIN = 2.6; // lifetime buy SOL / sell SOL
 const MAIN_FLOW_MIN = 0.8; // net SOL flow over the recent window
@@ -32,9 +32,9 @@ const FILL_BUYERS = 15;
 const FILL_REAL_MIN = 6;
 const FILL_REAL_MAX = 30;
 const FILL_BS_MIN = 2.0;
-const FILL_SIZE = 0.035;
-const FILL_TARGET_MINTS = 27; // distinct mints to aim for (guardrail: 20)
-const FILL_START_ELAPSED = 55_000; // slots into the window before filling
+const FILL_SIZE = 0.03;
+const FILL_TARGET_MINTS = 24; // distinct mints to aim for (guardrail: 20)
+const FILL_START_ELAPSED = 90_000; // slots into the window before filling
 
 // ---- position management ----
 const MAX_POS_SOL = 2.6; // most SOL committed to one coin
